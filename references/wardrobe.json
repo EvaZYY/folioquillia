@@ -1,0 +1,1771 @@
+{
+  "name": "Folioquillia Wardrobe",
+  "version": 4,
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "scope": "原创穿搭配方、配色与推荐组合数据。人像、生成样图不在本数据集授权范围内。",
+  "outfits": [
+    {
+      "id": "wrap",
+      "name": "裹身长裙",
+      "silhouette": "连衣裙",
+      "recipe": "{主色}交叠V领长袖裹身裙，侧腰系带，小腿中段不对称裙摆，深色低跟尖头鞋",
+      "direction": "都市简约",
+      "styles": [
+        "01",
+        "02"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "presentation": [
+        "女装"
+      ]
+    },
+    {
+      "id": "coat",
+      "name": "长风衣",
+      "silhouette": "长外套",
+      "recipe": "{主色}过膝双排扣风衣敞穿，米白高领针织衫，燕麦色窄脚裤，棕色皮革短靴",
+      "direction": "复古叠穿",
+      "styles": [
+        "01",
+        "02",
+        "05"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "presentation": [
+        "中性",
+        "男装",
+        "女装"
+      ]
+    },
+    {
+      "id": "playsuit",
+      "name": "灯笼背带短裤",
+      "silhouette": "短裤",
+      "recipe": "{主色}灯芯绒背带灯笼短裤，大胸兜，奶油色圆领长袖衫，白短袜，焦糖圆头搭扣鞋",
+      "direction": "田园休闲",
+      "styles": [
+        "03",
+        "05",
+        "06"
+      ],
+      "occasions": [
+        "日常",
+        "度假"
+      ],
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "coveralls",
+      "name": "工装连体裤",
+      "silhouette": "连体裤",
+      "recipe": "{主色}翻领连体裤，卷袖收腰，直筒裤腿，窄对比色腰带，米白厚底工装靴",
+      "direction": "实用工装",
+      "styles": [
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "户外",
+        "日常"
+      ],
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "presentation": [
+        "男装"
+      ]
+    },
+    {
+      "id": "cape",
+      "name": "短斗篷与百褶裙",
+      "silhouette": "斗篷",
+      "recipe": "{主色}圆弧短斗篷，单枚奶油圆扣，同色系深色膝下百褶裙，同系浅色圆头踝靴",
+      "direction": "旅行层搭",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "户外",
+        "度假"
+      ],
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "presentation": [
+        "女装"
+      ]
+    },
+    {
+      "id": "vest",
+      "name": "马甲阔腿套装",
+      "silhouette": "阔腿套装",
+      "recipe": "{主色}无领短马甲和同色高腰宽腿裤，象牙白长袖衬衫，深棕乐福鞋",
+      "direction": "都会剪裁",
+      "styles": [
+        "01",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "presentation": [
+        "中性",
+        "男装",
+        "女装"
+      ]
+    },
+    {
+      "id": "sailor",
+      "name": "海风水手裙",
+      "silhouette": "连衣裙",
+      "recipe": "{主色}方形翻领直身连衣裙，米白双道滚边，短袖，白袜和深灰帆布鞋",
+      "direction": "都市简约",
+      "styles": [
+        "01",
+        "02"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "seasons": [
+        "夏"
+      ],
+      "presentation": [
+        "女装"
+      ]
+    },
+    {
+      "id": "duffle",
+      "name": "牛角扣长外套",
+      "silhouette": "长外套",
+      "recipe": "{主色}毛呢连帽大衣，木纹牛角扣，奶白圆领衫，深色灯芯绒裤，平底皮靴",
+      "direction": "复古叠穿",
+      "styles": [
+        "01",
+        "02",
+        "05"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "culotte",
+      "name": "箱褶百慕大",
+      "silhouette": "短裤",
+      "recipe": "{主色}箱褶及膝百慕大短裤，同色短袖开领衬衫，白色背心，厚底凉鞋",
+      "direction": "田园休闲",
+      "styles": [
+        "03",
+        "05",
+        "06"
+      ],
+      "occasions": [
+        "日常",
+        "度假"
+      ],
+      "seasons": [
+        "夏"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "boiler",
+      "name": "无袖束脚连体装",
+      "silhouette": "连体裤",
+      "recipe": "{主色}无袖直领连体衣，脚踝抽绳收口，内穿灰白横纹长袖，深色便鞋",
+      "direction": "实用工装",
+      "styles": [
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "户外",
+        "日常"
+      ],
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "presentation": [
+        "中性",
+        "男装",
+        "女装"
+      ]
+    },
+    {
+      "id": "poncho",
+      "name": "不对称披风",
+      "silhouette": "斗篷",
+      "recipe": "{主色}斜襟披风垂至大腿，内穿薄高领、窄腿深色长裤与系带短靴",
+      "direction": "旅行层搭",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "户外",
+        "度假"
+      ],
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "suit",
+      "name": "双褶阔腿西装",
+      "silhouette": "阔腿套装",
+      "recipe": "{主色}短西装与双褶阔腿裤，浅灰圆领内搭，黑色方头鞋",
+      "direction": "都会剪裁",
+      "styles": [
+        "01",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "seasons": [
+        "春",
+        "秋",
+        "冬"
+      ],
+      "presentation": [
+        "中性",
+        "男装",
+        "女装"
+      ]
+    },
+    {
+      "id": "frogcoat",
+      "name": "斜襟开衩长衫",
+      "silhouette": "长外套",
+      "recipe": "{主色}棉麻斜襟长衫，圆立领，两枚横向盘扣，双侧开衩，内搭本白直筒裤、深色布鞋",
+      "direction": "复古叠穿",
+      "styles": [
+        "01",
+        "02",
+        "05"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "presentation": [
+        "中性",
+        "男装",
+        "女装"
+      ]
+    },
+    {
+      "id": "arcade",
+      "name": "拼色运动马甲阔腿裤",
+      "silhouette": "阔腿套装",
+      "recipe": "{主色}尼龙运动马甲和同色宽腿运动裤，侧缝一道对比色宽条，白色短袖内搭、厚底球鞋",
+      "direction": "都会剪裁",
+      "styles": [
+        "01",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-1-1",
+      "name": "衬衫连衣裙",
+      "silhouette": "连衣裙",
+      "recipe": "{主色}棉府绸翻领连衣裙，细腰绳，直摆及膝，奶白德训鞋",
+      "seasons": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "direction": "都市简约",
+      "styles": [
+        "01",
+        "02"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "presentation": [
+        "女装"
+      ]
+    },
+    {
+      "id": "look-1-2",
+      "name": "针织长裙",
+      "silhouette": "连衣裙",
+      "recipe": "{主色}罗纹长袖连衣裙，小立领，踝上侧开衩，平底皮靴",
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "direction": "都市简约",
+      "styles": [
+        "01",
+        "02"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "presentation": [
+        "女装"
+      ]
+    },
+    {
+      "id": "look-1-3",
+      "name": "方领亚麻裙",
+      "silhouette": "连衣裙",
+      "recipe": "{主色}宽肩方领亚麻裙，侧边一排包扣，低帮帆布鞋",
+      "seasons": [
+        "夏"
+      ],
+      "direction": "都市简约",
+      "styles": [
+        "01",
+        "02"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "presentation": [
+        "女装"
+      ]
+    },
+    {
+      "id": "look-2-1",
+      "name": "猎装大衣",
+      "silhouette": "长外套",
+      "recipe": "{主色}厚斜纹猎装长外套，大翻领，内搭棉衫、直筒裤与系带皮靴",
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "direction": "复古叠穿",
+      "styles": [
+        "01",
+        "02",
+        "05"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "presentation": [
+        "男装"
+      ]
+    },
+    {
+      "id": "look-2-2",
+      "name": "防雨长衫",
+      "silhouette": "长外套",
+      "recipe": "{主色}轻薄立领防雨长衫，内搭圆领衫、窄腿裤与短雨靴",
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "direction": "复古叠穿",
+      "styles": [
+        "01",
+        "02",
+        "05"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-3-1",
+      "name": "营地短裤",
+      "silhouette": "短裤",
+      "recipe": "{主色}高腰帆布营地短裤与同色翻领短衫，织带腰带，低帮徒步鞋",
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "direction": "田园休闲",
+      "styles": [
+        "03",
+        "05",
+        "06"
+      ],
+      "occasions": [
+        "日常",
+        "度假"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-3-2",
+      "name": "泡袖背带短装",
+      "silhouette": "短裤",
+      "recipe": "{主色}双排扣背带短裤配本白棉布泡袖衫，短袜和搭扣鞋",
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "direction": "田园休闲",
+      "styles": [
+        "03",
+        "05",
+        "06"
+      ],
+      "occasions": [
+        "日常",
+        "度假"
+      ],
+      "presentation": [
+        "女装"
+      ]
+    },
+    {
+      "id": "look-3-3",
+      "name": "灯芯绒短套装",
+      "silhouette": "短裤",
+      "recipe": "{主色}粗灯芯绒短裤、同色箱形短外套、羊毛袜和厚底靴",
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "direction": "田园休闲",
+      "styles": [
+        "03",
+        "05",
+        "06"
+      ],
+      "occasions": [
+        "日常",
+        "度假"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-4-1",
+      "name": "防寒连体装",
+      "silhouette": "连体裤",
+      "recipe": "{主色}绗缝长袖连体衣，护膝拼片，罗纹脚口，系带短靴",
+      "seasons": [
+        "冬"
+      ],
+      "direction": "实用工装",
+      "styles": [
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "户外",
+        "日常"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-4-2",
+      "name": "园艺背带裤",
+      "silhouette": "连体裤",
+      "recipe": "{主色}宽直筒帆布背带裤，前胸袋，本白衬衫与胶底布鞋",
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "direction": "实用工装",
+      "styles": [
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "户外",
+        "日常"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-4-3",
+      "name": "轻帆布飞行服",
+      "silhouette": "连体裤",
+      "recipe": "{主色}短袖连体飞行服，腰部抽绳，低帮运动鞋",
+      "seasons": [
+        "夏"
+      ],
+      "direction": "实用工装",
+      "styles": [
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "户外",
+        "日常"
+      ],
+      "presentation": [
+        "男装"
+      ]
+    },
+    {
+      "id": "look-5-1",
+      "name": "雨披套装",
+      "silhouette": "斗篷",
+      "recipe": "{主色}短款防雨斗篷，压胶门襟，灰色直筒裤与短雨靴",
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "direction": "旅行层搭",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "户外",
+        "度假"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-5-2",
+      "name": "披肩长裤装",
+      "silhouette": "斗篷",
+      "recipe": "{主色}细亚麻披肩，内穿同色背心和米白直筒裤，编织平底鞋",
+      "seasons": [
+        "夏"
+      ],
+      "direction": "旅行层搭",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "户外",
+        "度假"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-5-3",
+      "name": "围裹毛披风",
+      "silhouette": "斗篷",
+      "recipe": "{主色}毛毡立领披风，侧扣固定，灯芯绒裤，厚底短靴",
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "direction": "旅行层搭",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "户外",
+        "度假"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-6-1",
+      "name": "短袖宽裤装",
+      "silhouette": "阔腿套装",
+      "recipe": "{主色}短袖亚麻方领上衣与同色高腰宽裤，平底鞋",
+      "seasons": [
+        "夏"
+      ],
+      "direction": "都会剪裁",
+      "styles": [
+        "01",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-6-2",
+      "name": "羊毛宽裤装",
+      "silhouette": "阔腿套装",
+      "recipe": "{主色}羊毛宽腿长裤和同色落肩开衫，米白内搭和皮靴",
+      "seasons": [
+        "冬"
+      ],
+      "direction": "都会剪裁",
+      "styles": [
+        "01",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "通勤",
+        "日常"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-7-1",
+      "name": "田径热身装",
+      "silhouette": "束脚裤装",
+      "recipe": "{主色}立领训练夹克，侧条束脚裤与跑鞋",
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "direction": "运动训练",
+      "styles": [
+        "04",
+        "06",
+        "03"
+      ],
+      "occasions": [
+        "运动",
+        "户外"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-7-2",
+      "name": "冬训棉服",
+      "silhouette": "束脚裤装",
+      "recipe": "{主色}短绗棉运动上衣，厚束脚长裤和训练鞋",
+      "seasons": [
+        "冬"
+      ],
+      "direction": "运动训练",
+      "styles": [
+        "04",
+        "06",
+        "03"
+      ],
+      "occasions": [
+        "运动",
+        "户外"
+      ],
+      "presentation": [
+        "男装"
+      ]
+    },
+    {
+      "id": "look-7-3",
+      "name": "街舞练习服",
+      "silhouette": "束脚裤装",
+      "recipe": "{主色}宽松无袖运动衫，薄尼龙束脚裤和高帮球鞋",
+      "seasons": [
+        "夏"
+      ],
+      "direction": "运动训练",
+      "styles": [
+        "04",
+        "06",
+        "03"
+      ],
+      "occasions": [
+        "运动",
+        "户外"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-7-4",
+      "name": "骑行热身装",
+      "silhouette": "束脚裤装",
+      "recipe": "{主色}短身半拉链训练衫，收脚软壳裤和轻便球鞋",
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "direction": "运动训练",
+      "styles": [
+        "04",
+        "06",
+        "03"
+      ],
+      "occasions": [
+        "运动",
+        "户外"
+      ],
+      "presentation": [
+        "中性",
+        "男装",
+        "女装"
+      ]
+    },
+    {
+      "id": "look-7-5",
+      "name": "球场训练装",
+      "silhouette": "束脚裤装",
+      "recipe": "{主色}落肩网眼球衣，九分束口运动裤和球鞋",
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "direction": "运动训练",
+      "styles": [
+        "04",
+        "06",
+        "03"
+      ],
+      "occasions": [
+        "运动",
+        "户外"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-8-1",
+      "name": "陶艺围裙",
+      "silhouette": "围裙罩衫",
+      "recipe": "{主色}厚帆布交叉背带长围裙，卷袖棉衫、直筒裤和包头布鞋",
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "direction": "艺术工作室",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "日常",
+        "工作室"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-8-2",
+      "name": "印刷工坊罩衣",
+      "silhouette": "围裙罩衫",
+      "recipe": "{主色}短袖棉布罩衣，围裹前片和大贴袋，七分裤与帆布鞋",
+      "seasons": [
+        "夏"
+      ],
+      "direction": "艺术工作室",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "日常",
+        "工作室"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-8-3",
+      "name": "木作围裙",
+      "silhouette": "围裙罩衫",
+      "recipe": "{主色}油蜡布分腿工作围裙，高领毛衣、工作裤和靴子",
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "direction": "艺术工作室",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "日常",
+        "工作室"
+      ],
+      "presentation": [
+        "男装"
+      ]
+    },
+    {
+      "id": "look-8-4",
+      "name": "花房工作装",
+      "silhouette": "围裙罩衫",
+      "recipe": "{主色}侧系带亚麻围裙，本白短衫、轻棉裤和矮帮布鞋",
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "direction": "艺术工作室",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "日常",
+        "工作室"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-8-5",
+      "name": "装帧工装",
+      "silhouette": "围裙罩衫",
+      "recipe": "{主色}厚棉背心式罩衣，斜分割大衣袋，宽袖卫衣、长裤和皮鞋",
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "direction": "艺术工作室",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "日常",
+        "工作室"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-9-1",
+      "name": "学院背心装",
+      "silhouette": "直筒裤装",
+      "recipe": "{主色}V领针织背心，本白衬衫、压褶直筒裤和乐福鞋",
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "direction": "现代学院",
+      "styles": [
+        "01",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "校园",
+        "通勤"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-9-2",
+      "name": "辩论社套装",
+      "silhouette": "直筒裤装",
+      "recipe": "{主色}单排扣学院西装，细斜纹直筒裤，灰色内搭和系带皮鞋",
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "direction": "现代学院",
+      "styles": [
+        "01",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "校园",
+        "通勤"
+      ],
+      "presentation": [
+        "男装"
+      ]
+    },
+    {
+      "id": "look-9-3",
+      "name": "夏季课室装",
+      "silhouette": "直筒裤装",
+      "recipe": "{主色}短袖细条针织衫，九分棉布直筒裤，白帆布鞋",
+      "seasons": [
+        "夏"
+      ],
+      "direction": "现代学院",
+      "styles": [
+        "01",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "校园",
+        "通勤"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-9-4",
+      "name": "图书馆开衫",
+      "silhouette": "直筒裤装",
+      "recipe": "{主色}厚绞花开衫，翻领衬衫、羊毛直筒裤和平底皮靴",
+      "seasons": [
+        "冬"
+      ],
+      "direction": "现代学院",
+      "styles": [
+        "01",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "校园",
+        "通勤"
+      ],
+      "presentation": [
+        "中性",
+        "男装",
+        "女装"
+      ]
+    },
+    {
+      "id": "look-9-5",
+      "name": "灯芯绒课堂装",
+      "silhouette": "直筒裤装",
+      "recipe": "{主色}灯芯绒衬衫外套，素色内搭、直筒长裤与胶底便鞋",
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "direction": "现代学院",
+      "styles": [
+        "01",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "校园",
+        "通勤"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-10-1",
+      "name": "乐队演出服",
+      "silhouette": "喇叭裤装",
+      "recipe": "{主色}收腰短夹克配同色微喇长裤、小跟短靴",
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "direction": "舞台律动",
+      "styles": [
+        "01",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "表演",
+        "日常"
+      ],
+      "presentation": [
+        "男装"
+      ]
+    },
+    {
+      "id": "look-10-2",
+      "name": "复古迪斯科装",
+      "silhouette": "喇叭裤装",
+      "recipe": "{主色}缎纹无袖背心，宽腰头喇叭裤和方头鞋",
+      "seasons": [
+        "夏"
+      ],
+      "direction": "舞台律动",
+      "styles": [
+        "01",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "表演",
+        "日常"
+      ],
+      "presentation": [
+        "中性",
+        "男装",
+        "女装"
+      ]
+    },
+    {
+      "id": "look-10-3",
+      "name": "爵士排练服",
+      "silhouette": "喇叭裤装",
+      "recipe": "{主色}罗纹上衣，弹力微喇裤，软底练习鞋",
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "direction": "舞台律动",
+      "styles": [
+        "01",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "表演",
+        "日常"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-10-4",
+      "name": "冬日舞台装",
+      "silhouette": "喇叭裤装",
+      "recipe": "{主色}短毛呢外套、贴身高领衫、厚喇叭长裤与短靴",
+      "seasons": [
+        "冬"
+      ],
+      "direction": "舞台律动",
+      "styles": [
+        "01",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "表演",
+        "日常"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-10-5",
+      "name": "音乐节套装",
+      "silhouette": "喇叭裤装",
+      "recipe": "{主色}棉麻系结短衫和高腰喇叭裤，厚底帆布鞋",
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "direction": "舞台律动",
+      "styles": [
+        "01",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "表演",
+        "日常"
+      ],
+      "presentation": [
+        "女装"
+      ]
+    },
+    {
+      "id": "look-11-1",
+      "name": "度假伞裙装",
+      "silhouette": "两件式裙装",
+      "recipe": "{主色}无袖棉衫配斜裁大摆伞裙、编带凉鞋",
+      "seasons": [
+        "夏"
+      ],
+      "direction": "海岸假日",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "度假",
+        "日常"
+      ],
+      "presentation": [
+        "女装"
+      ]
+    },
+    {
+      "id": "look-11-2",
+      "name": "海风百褶套装",
+      "silhouette": "两件式裙装",
+      "recipe": "{主色}短款翻领衫配及膝箱褶裙、布面便鞋",
+      "seasons": [
+        "春",
+        "夏"
+      ],
+      "direction": "海岸假日",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "度假",
+        "日常"
+      ],
+      "presentation": [
+        "女装"
+      ]
+    },
+    {
+      "id": "look-11-3",
+      "name": "针织半裙装",
+      "silhouette": "两件式裙装",
+      "recipe": "{主色}短圆领开衫配羊毛中长裙、不透肤袜和踝靴",
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "direction": "海岸假日",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "度假",
+        "日常"
+      ],
+      "presentation": [
+        "女装"
+      ]
+    },
+    {
+      "id": "look-11-4",
+      "name": "裹片半裙装",
+      "silhouette": "两件式裙装",
+      "recipe": "{主色}亚麻短袖衬衫、系带裹片半裙和平底凉鞋",
+      "seasons": [
+        "夏"
+      ],
+      "direction": "海岸假日",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "度假",
+        "日常"
+      ],
+      "presentation": [
+        "女装"
+      ]
+    },
+    {
+      "id": "look-11-5",
+      "name": "灯芯绒半裙装",
+      "silhouette": "两件式裙装",
+      "recipe": "{主色}粗罗纹套头衫配双袋半裙，系带便鞋",
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "direction": "海岸假日",
+      "styles": [
+        "02",
+        "03",
+        "05"
+      ],
+      "occasions": [
+        "度假",
+        "日常"
+      ],
+      "presentation": [
+        "女装"
+      ]
+    },
+    {
+      "id": "look-12-1",
+      "name": "山行夹克装",
+      "silhouette": "灯笼长裤装",
+      "recipe": "{主色}短软壳夹克，膝部打褶的灯笼长裤与登山鞋",
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "direction": "山地轻装",
+      "styles": [
+        "02",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "户外",
+        "运动"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-12-2",
+      "name": "冬日远足装",
+      "silhouette": "灯笼长裤装",
+      "recipe": "{主色}连帽短羽绒服、羊毛灯笼裤和厚底雪靴",
+      "seasons": [
+        "冬"
+      ],
+      "direction": "山地轻装",
+      "styles": [
+        "02",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "户外",
+        "运动"
+      ],
+      "presentation": [
+        "男装"
+      ]
+    },
+    {
+      "id": "look-12-3",
+      "name": "溪谷漫步装",
+      "silhouette": "灯笼长裤装",
+      "recipe": "{主色}透气短袖开领衫、轻薄灯笼裤与涉水鞋",
+      "seasons": [
+        "夏"
+      ],
+      "direction": "山地轻装",
+      "styles": [
+        "02",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "户外",
+        "运动"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-12-4",
+      "name": "林间背心装",
+      "silhouette": "灯笼长裤装",
+      "recipe": "{主色}多袋短马甲、长袖衬衫、抽褶灯笼裤与徒步鞋",
+      "seasons": [
+        "春",
+        "秋"
+      ],
+      "direction": "山地轻装",
+      "styles": [
+        "02",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "户外",
+        "运动"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    },
+    {
+      "id": "look-12-5",
+      "name": "营地防寒装",
+      "silhouette": "灯笼长裤装",
+      "recipe": "{主色}摇粒绒短外套、加绒灯笼裤和山地短靴",
+      "seasons": [
+        "秋",
+        "冬"
+      ],
+      "direction": "山地轻装",
+      "styles": [
+        "02",
+        "04",
+        "06"
+      ],
+      "occasions": [
+        "户外",
+        "运动"
+      ],
+      "presentation": [
+        "中性"
+      ]
+    }
+  ],
+  "palettes": [
+    {
+      "id": "berry",
+      "name": "莓红",
+      "hex": "#A53653",
+      "family": "红"
+    },
+    {
+      "id": "pine",
+      "name": "松绿",
+      "hex": "#33654D",
+      "family": "绿"
+    },
+    {
+      "id": "sun",
+      "name": "向日葵黄",
+      "hex": "#E9AE32",
+      "family": "黄"
+    },
+    {
+      "id": "cobalt",
+      "name": "钴蓝",
+      "hex": "#2857C1",
+      "family": "蓝"
+    },
+    {
+      "id": "lilac",
+      "name": "丁香紫",
+      "hex": "#A784CA",
+      "family": "紫"
+    },
+    {
+      "id": "ochre",
+      "name": "赭橙",
+      "hex": "#C76C32",
+      "family": "橙"
+    },
+    {
+      "id": "tone-1-a",
+      "family": "红",
+      "name": "砖红",
+      "hex": "#B34D43"
+    },
+    {
+      "id": "tone-1-b",
+      "family": "红",
+      "name": "石榴红",
+      "hex": "#982E40"
+    },
+    {
+      "id": "tone-2-a",
+      "family": "绿",
+      "name": "竹青",
+      "hex": "#55916E"
+    },
+    {
+      "id": "tone-2-b",
+      "family": "绿",
+      "name": "橄榄绿",
+      "hex": "#707944"
+    },
+    {
+      "id": "tone-3-a",
+      "family": "黄",
+      "name": "柠檬黄",
+      "hex": "#D5B83B"
+    },
+    {
+      "id": "tone-3-b",
+      "family": "黄",
+      "name": "蜂蜜黄",
+      "hex": "#D79930"
+    },
+    {
+      "id": "tone-4-a",
+      "family": "蓝",
+      "name": "海蓝",
+      "hex": "#356C9C"
+    },
+    {
+      "id": "tone-4-b",
+      "family": "蓝",
+      "name": "靛蓝",
+      "hex": "#3E5090"
+    },
+    {
+      "id": "tone-5-a",
+      "family": "紫",
+      "name": "梅紫",
+      "hex": "#8F598B"
+    },
+    {
+      "id": "tone-5-b",
+      "family": "紫",
+      "name": "鸢尾紫",
+      "hex": "#7468B1"
+    },
+    {
+      "id": "tone-6-a",
+      "family": "橙",
+      "name": "柿橙",
+      "hex": "#DF793F"
+    },
+    {
+      "id": "tone-6-b",
+      "family": "橙",
+      "name": "杏橙",
+      "hex": "#E49A62"
+    },
+    {
+      "id": "rose",
+      "name": "灰玫粉",
+      "hex": "#CF91A3",
+      "family": "粉"
+    },
+    {
+      "id": "shell",
+      "name": "贝壳粉",
+      "hex": "#EAB9BC",
+      "family": "粉"
+    },
+    {
+      "id": "teal",
+      "name": "深青",
+      "hex": "#227C80",
+      "family": "青"
+    },
+    {
+      "id": "aqua",
+      "name": "湖青",
+      "hex": "#4CAAB1",
+      "family": "青"
+    },
+    {
+      "id": "walnut",
+      "name": "胡桃棕",
+      "hex": "#694937",
+      "family": "棕"
+    },
+    {
+      "id": "mocha",
+      "name": "摩卡棕",
+      "hex": "#91725A",
+      "family": "棕"
+    },
+    {
+      "id": "slate",
+      "name": "岩灰",
+      "hex": "#66717B",
+      "family": "灰"
+    },
+    {
+      "id": "graphite",
+      "name": "石墨灰",
+      "hex": "#495058",
+      "family": "灰"
+    }
+  ],
+  "first_collection": [
+    {
+      "style": "韩漫厚涂",
+      "outfit": "wrap",
+      "palette": "berry",
+      "direction": "都市轻礼装"
+    },
+    {
+      "style": "国风层叠剪纸",
+      "outfit": "frogcoat",
+      "palette": "pine",
+      "direction": "新中式叠穿"
+    },
+    {
+      "style": "绘本简笔Q版",
+      "outfit": "playsuit",
+      "palette": "sun",
+      "direction": "田园休闲"
+    },
+    {
+      "style": "电影感三维卡通",
+      "outfit": "coveralls",
+      "palette": "cobalt",
+      "direction": "机能工装"
+    },
+    {
+      "style": "手作软陶",
+      "outfit": "cape",
+      "palette": "lilac",
+      "direction": "复古学院"
+    },
+    {
+      "style": "街机像素",
+      "outfit": "arcade",
+      "palette": "ochre",
+      "direction": "街头运动"
+    }
+  ],
+  "alternative_collection": [
+    {
+      "outfit": "sailor",
+      "direction": "海岸水手装"
+    },
+    {
+      "outfit": "duffle",
+      "direction": "冬日学院装"
+    },
+    {
+      "outfit": "culotte",
+      "direction": "度假休闲装"
+    },
+    {
+      "outfit": "boiler",
+      "direction": "运动机能装"
+    },
+    {
+      "outfit": "poncho",
+      "direction": "旅行披风装"
+    },
+    {
+      "outfit": "suit",
+      "direction": "都市通勤装"
+    }
+  ],
+  "collection_note": "first_collection 和 alternative_collection 为旧版示例。正常选款从 outfits 和 palettes 抽取。",
+  "cuts_by_silhouette": {
+    "连衣裙": {
+      "upper": [
+        "",
+        "前腰到裙摆做两条弧形公主线",
+        "上身外加一片齐腰直裁假两件衣片",
+        "腰侧加斜向系结裹片"
+      ],
+      "lower": [
+        "",
+        "裙摆两侧加浅箱褶",
+        "膝下做宽幅拼边",
+        "后裙摆接两片短燕尾覆片"
+      ]
+    },
+    "长外套": {
+      "upper": [
+        "",
+        "肩部加圆弧防风覆片",
+        "肩背加水平双层挡片",
+        "单肩加可拆斜跨短肩片"
+      ],
+      "lower": [
+        "",
+        "后摆做双向开衩",
+        "前摆接两个大风琴袋",
+        "下摆两侧加收幅袢带"
+      ]
+    },
+    "短裤": {
+      "upper": [
+        "",
+        "裤腰两侧加弧边叠片",
+        "上装外加短直筒无领马甲",
+        "腰间加斜搭窄腰封"
+      ],
+      "lower": [
+        "",
+        "裤边做双折翻脚",
+        "裤腿侧面加宽幅撞料条",
+        "一侧大腿加扁平工具袋"
+      ]
+    },
+    "连体裤": {
+      "upper": [
+        "",
+        "腰两侧加弧线调节袢",
+        "肩部加直线拼接护肩",
+        "前身做偏心斜向拼片"
+      ],
+      "lower": [
+        "",
+        "裤腿加可拆护膝层",
+        "裤腿外缝加宽褶",
+        "下腿加双道束带"
+      ]
+    },
+    "斗篷": {
+      "upper": [
+        "",
+        "肩头加圆瓣小覆肩",
+        "肩背做成水平叠层",
+        "一侧肩部用斜向布袢收拢"
+      ],
+      "lower": [
+        "",
+        "外摆做波形分瓣",
+        "下摆接宽幅异质布边",
+        "内外两层做错落长短摆"
+      ]
+    },
+    "阔腿套装": {
+      "upper": [
+        "",
+        "上装腰侧加圆弧收褶",
+        "上装肩线加直裁短背片",
+        "上装前身加斜掩贴片"
+      ],
+      "lower": [
+        "",
+        "裤腿侧面加放量活褶",
+        "裤脚加宽翻折边",
+        "裤腿前片做纵向双脊线"
+      ]
+    },
+    "束脚裤装": {
+      "upper": [
+        "",
+        "上装肩胸拼圆弧育克",
+        "上装前身拼长方挡风片",
+        "上装加单侧斜向短覆层"
+      ],
+      "lower": [
+        "",
+        "小腿侧面加可调折片",
+        "大腿外侧做工具袋",
+        "膝前加立体折省"
+      ]
+    },
+    "围裙罩衫": {
+      "upper": [
+        "",
+        "罩衣前胸加弧边小胸兜",
+        "前胸改为直角双层护片",
+        "罩衣加一条斜向固定布带"
+      ],
+      "lower": [
+        "",
+        "下摆加分腿活动衩",
+        "腰侧加两层工具插袋",
+        "前襟加可折起的小工作片"
+      ]
+    },
+    "直筒裤装": {
+      "upper": [
+        "",
+        "上装加圆弧侧腰片",
+        "肩线做方形外搭肩片",
+        "胸前加斜向翻叠片"
+      ],
+      "lower": [
+        "",
+        "裤腿外侧加宽滚条",
+        "裤脚做反折宽边",
+        "裤腿前侧加纵向双褶"
+      ]
+    },
+    "喇叭裤装": {
+      "upper": [
+        "",
+        "上装加贴腰弧面短背心",
+        "肩部加横向方形拼片",
+        "上装前身叠一片斜腰封"
+      ],
+      "lower": [
+        "",
+        "膝下加扇形插片",
+        "裤边拼宽幅异面料",
+        "后裤腿加窄开衩覆片"
+      ]
+    },
+    "两件式裙装": {
+      "upper": [
+        "",
+        "上装加圆弧收腰短覆片",
+        "上装外叠直裁短马甲",
+        "上衣一侧加系结搭片"
+      ],
+      "lower": [
+        "",
+        "裙摆前片加倒褶",
+        "半裙侧身加开衩叠片",
+        "下摆接宽幅拼布边"
+      ]
+    },
+    "灯笼长裤装": {
+      "upper": [
+        "",
+        "上装加圆弧短覆肩",
+        "上装拼直线前胸护片",
+        "上装侧腰加斜向收拢带"
+      ],
+      "lower": [
+        "",
+        "裤膝加弯曲活动省",
+        "脚口加宽护踝片",
+        "大腿侧加竖向立体袋"
+      ]
+    }
+  }
+}
