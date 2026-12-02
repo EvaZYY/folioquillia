@@ -1,0 +1,4 @@
+interface:
+  display_name: "Folioquillia"
+  short_description: "从一张人像生成六款短视频角色，选款、局部调整并确认后制作全套资产"
+  default_prompt: "用 $folioquillia 开始设计我的六款角色。"

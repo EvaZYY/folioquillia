@@ -1,0 +1,10 @@
+Folioquillia Wardrobe — CC0 1.0 Universal
+
+To the extent possible under law, all copyright and related or neighboring
+rights in the original outfit recipes, palette records and combinations in
+wardrobe.json are waived under CC0 1.0 Universal.
+
+Legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Scope: wardrobe.json only. This dedication does not apply to reference
+photos, the likeness of any person, generated previews or unrelated files.
